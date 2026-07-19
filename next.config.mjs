@@ -1,7 +1,3 @@
-const nextConfig = {
-  experimental: {
-    useWasmBinary: true,
-  },
-};
+const nextConfig = {};
 
 export default nextConfig;
