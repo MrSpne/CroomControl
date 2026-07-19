@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+:root {
+  --font-body: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --font-heading: Georgia, "Times New Roman", serif;
+  --parchment: #f2e7cf;
+  --parchment-strong: #e0cfad;
+  --ink: #2e1f18;
+  --ink-soft: #655141;
+  --bronze: #9d6f3f;
+  --bronze-deep: #6f4821;
+  --wine: #7f1f2d;
+  --forest: #29523b;
+  --line: #b69267;
+  --panel: rgba(255, 248, 236, 0.88);
+  --shadow: rgba(34, 22, 14, 0.18);
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-heading);
+  --color-background: var(--parchment);
+  --color-foreground: var(--ink);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-body), serif;
+  background:
+    radial-gradient(circle at top, rgba(255, 245, 221, 0.95), transparent 36%),
+    linear-gradient(180deg, #efe2c1 0%, #e6d1ae 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 24px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent),
+    radial-gradient(circle at bottom right, rgba(111, 72, 33, 0.12), transparent 24%);
+}
+
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--panel);
+  box-shadow: 0 18px 50px var(--shadow);
+  backdrop-filter: blur(7px);
+}
+
+.panel-dark {
+  border: 1px solid rgba(182, 146, 103, 0.35);
+  background: linear-gradient(145deg, rgba(68, 42, 27, 0.94), rgba(43, 27, 19, 0.96));
+  color: #f8edda;
+  box-shadow: 0 20px 60px rgba(27, 15, 9, 0.42);
+}
+
+.field {
+  width: 100%;
+  border: 1px solid rgba(111, 72, 33, 0.25);
+  border-radius: 14px;
+  background: rgba(255, 251, 244, 0.96);
+  padding: 12px 14px;
+  color: var(--ink);
+  outline: none;
+}
+
+.field:focus {
+  border-color: var(--bronze);
+  box-shadow: 0 0 0 3px rgba(157, 111, 63, 0.16);
+}
+
+.button-primary {
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--wine), #9f2f42);
+  color: #fff3ea;
+  padding: 12px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button-secondary {
+  border: 1px solid rgba(111, 72, 33, 0.25);
+  border-radius: 14px;
+  background: rgba(255, 250, 242, 0.9);
+  color: var(--ink);
+  padding: 12px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button-inline {
+  border: 0;
+  border-radius: 12px;
+  background: rgba(157, 111, 63, 0.14);
+  color: var(--bronze-deep);
+  padding: 8px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button-danger {
+  border: 0;
+  border-radius: 12px;
+  background: rgba(127, 31, 45, 0.16);
+  color: var(--wine);
+  padding: 8px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  background: rgba(157, 111, 63, 0.12);
+  color: var(--bronze-deep);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th,
+.data-table td {
+  border-bottom: 1px solid rgba(182, 146, 103, 0.28);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.data-table th {
+  color: var(--ink-soft);
+  font-size: 0.84rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
